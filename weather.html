@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather for casting</title>
+    <style>
+        body{
+            font-size: medium;
+            display: flex;
+            width: 200px;
+            height: 300px;
+            
+
+            border-radius: 5px;
+            border-color: blueviolet;
+            margin-top: 100px;
+            margin-left: 550px;
+            
+            
+        }
+
+        .bg-video {
+        position: fixed;
+        top: 0;
+        left: 0;
+        min-width: 100%;
+        min-height: 100%;
+        z-index: -1;
+        object-fit: cover;
+        filter: brightness(0.5);
+        }
+        
+        .card{
+             width: 500px;
+            height: 200px;
+            background: rgb(208, 232, 240);
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow:2 5px 7px rgba(0,0,0,0,2);
+           
+        }
+        input{
+            padding: 6px;
+            width: 80px;
+            border-radius: 8px;
+            border: 1px;
+
+        }
+        button{
+            padding: 0 13px;
+            margin-left: 5px;
+            background: plum;
+            cursor: pointer;
+        }
+        img{
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+<h2>
+    &#127782;&#65039;Weather App ForeCast</h2>
+    <input type="text" id="cityinput" placeholder="Enter city">
+    <button id="searchBtn">Search</button>
+    <div id="result"></div>
+    </div>
+
+      <video autoplay muted loop class="bg-video">
+    <source src="cloud.mp4" type="video/mp4">
+
+    <script src="weather.js"></script>
+</body>
+</html>
